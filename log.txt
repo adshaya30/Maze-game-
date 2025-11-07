@@ -1,0 +1,3 @@
+ERROR: Invalid pole definition [2, 1, 0, 3]. Poles must go upward (lower floor to higher floor). Skipping.
+ERROR: The flag is placed on a blocked cell [1, 3, 5]. Reason: wall (added by walls.txt).
+ERROR: Please choose a different flag position in flag.txt.
